@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Model checkpoints (large — stored on Modal volume, not in repo)
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+
+# Data (stored on Modal volume, not in repo)
+data/
+*.pkl
+*.mat
+*.h5
+
+# Modal
+.modal/
+.modal.toml
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Misc
+*.log
+.env
