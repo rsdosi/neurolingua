@@ -1,0 +1,4 @@
+Stage 1 contrastive alignment — best dev 3.208 (per batch), 40 epochs on A100
+Stage 2 full model (enc_c) — best dev 0.2389, 30 epochs on A100
+Ablation enc_noc — best dev 0.2388 (encoder, no Stage-1 transfer)
+Ablation naive_noc — best dev 0.2420, diverged after epoch ~11
