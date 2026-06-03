@@ -1,0 +1,21 @@
+# Core ML / inference (pinned versions used in Modal image)
+torch==2.4.0
+transformers==4.44.2
+numpy==1.26.4
+scipy==1.13.1
+h5py==3.11.0
+
+# Evaluation metrics (used directly, bypassing hf_evaluate)
+jiwer==3.0.4
+sacrebleu==2.4.2
+bert-score==0.3.13
+
+# Demo
+gradio==4.44.0
+
+# Cloud orchestration (local install only)
+modal>=1.0.0
+
+# Misc
+tqdm
+requests
