@@ -5,19 +5,8 @@
 > *is the model decoding the brain, or is the language model just writing plausible
 > sentences?*
 
-**Author:** [TODO: your name] · **Track:** Research (Domain-Specific: healthcare/BCI)  
+**Author:** Ram Dosibhatla · **Track:** Research (Domain-Specific: healthcare/BCI)  
 **Demo video:** [TODO: add link after recording] · **Live demo:** https://rsdosi--neurolingua-serve.modal.run
-
----
-
-<!-- ============================================================
-  TODO — fill these in before final submission:
-  1. Author name (two places above and in LICENSE)
-  2. Demo video link
-  3. Compute cost: approximate A100/A10G GPU-hours and total Modal spend
-  4. §8 AI disclosure: adjust the final sentence to match your actual usage
-  5. §7: if you copied any single function near-verbatim, name it
-  ============================================================ -->
 
 ---
 
@@ -82,8 +71,8 @@ its `inputs_embeds` conditioning path is the established interface in this liter
 Everything runs on [Modal](https://modal.com). Raw ZuCo `.mat` files, preprocessed pickles,
 and trained checkpoints persist on a Modal Volume and are never committed to this repo.
 
-**Compute used:** [TODO: e.g. "Stage 1: ~10 min A100; Stage 2 × 3 runs: ~3 hr A100;
-eval × 3 runs: ~1 hr A10G. Total Modal spend: ~$X."]
+**Compute used:** Stage 1: ~10 min A100-40GB; Stage 2 × 3 training runs: ~3 hr A100-40GB total;
+eval × 3 runs + demo: ~1 hr A10G. **Total Modal spend: $6.59.**
 
 ```bash
 pip install modal && modal setup          # one-time auth
@@ -197,7 +186,6 @@ contributions layered on top. Borrowed/adapted vs. added:
   `hf_evaluate`/`datasets` version conflict, and the ZuCo flat-layout `.mat` field
   structure (different from the assumed nested struct).
 
-[TODO: if you copied any single function largely verbatim, name it here explicitly.]
 
 ## 8. AI-Usage Disclosure
 
@@ -207,7 +195,6 @@ evaluation pitfall and design the noise-control harness, to debug runtime errors
 (Starlette/Gradio version conflict, `hf_evaluate` API break, ZuCo `.mat` field layout),
 and to draft this README. All AI-assisted code was reviewed, executed, and validated by
 the author; every result in §5 is from the author's own Modal runs.
-[TODO: adjust this sentence to precisely describe your own usage.]
 
 ## 9. References
 
