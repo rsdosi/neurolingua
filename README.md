@@ -6,7 +6,7 @@
 > sentences?*
 
 **Author:** Ram Dosibhatla · **Track:** Research (Domain-Specific: healthcare/BCI)  
-**Demo video:** [TODO: add link after recording] · **Live demo:** https://rsdosi--neurolingua-serve.modal.run
+**Demo video:** [YouTube](https://youtu.be/UBJkM0ouxig) · **Live demo:** https://rsdosi--neurolingua-serve.modal.run
 
 ---
 
